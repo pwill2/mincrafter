@@ -1,0 +1,394 @@
+{
+  "meta": {
+    "supported_platforms": ["bedrock", "java"],
+    "default_bedrock_player_selector": "@p",
+    "default_java_player_selector": "@p"
+  },
+  "recipes": [
+    {
+      "id": "give_item",
+      "title": "Give an item",
+      "match_any": ["give me", "i want", "get me", "spawn", "can i have", "give"],
+      "slots": ["item", "amount"],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/give @p {item} {amount}"],
+        "notes": ["Cheats must be ON to use /give."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/give @p {item} {amount}"],
+        "notes": ["Cheats must be ON to use /give."]
+      }
+    },
+    {
+      "id": "gamemode_creative",
+      "title": "Switch to Creative",
+      "match_any": ["creative mode", "go creative", "make me creative"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/gamemode creative"],
+        "notes": ["Cheats must be ON to change gamemode."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/gamemode creative"],
+        "notes": ["Cheats must be ON to change gamemode."]
+      }
+    },
+    {
+      "id": "gamemode_survival",
+      "title": "Switch to Survival",
+      "match_any": ["survival mode", "go survival", "make me survival"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/gamemode survival"],
+        "notes": ["Cheats must be ON to change gamemode."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/gamemode survival"],
+        "notes": ["Cheats must be ON to change gamemode."]
+      }
+    },
+    {
+      "id": "teleport_coords",
+      "title": "Teleport to coordinates",
+      "match_any": ["teleport to", "tp to", "go to", "take me to"],
+      "slots": ["x", "y", "z"],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/tp @p {x} {y} {z}"],
+        "notes": ["Cheats must be ON to teleport."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/tp @p {x} {y} {z}"],
+        "notes": ["Cheats must be ON to teleport."]
+      }
+    },
+    {
+      "id": "teleport_player",
+      "title": "Teleport to a player",
+      "match_any": ["teleport to my friend", "tp to my friend", "teleport to", "tp to"],
+      "slots": ["playerName"],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/tp @p {playerName}"],
+        "notes": ["Cheats must be ON to teleport.", "Player name must match exactly."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/tp @p {playerName}"],
+        "notes": ["Cheats must be ON to teleport.", "Player name must match exactly."]
+      }
+    },
+    {
+      "id": "set_spawn",
+      "title": "Set world spawn here",
+      "match_any": ["set spawn", "make this spawn", "spawn here"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/setworldspawn"],
+        "notes": ["Cheats must be ON to use /setworldspawn."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/setworldspawn"],
+        "notes": ["Cheats must be ON to use /setworldspawn."]
+      }
+    },
+    {
+      "id": "set_personal_spawn",
+      "title": "Set my spawn point here",
+      "match_any": ["set my spawn", "set spawnpoint", "spawnpoint here"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/spawnpoint @p ~ ~ ~"],
+        "notes": ["Cheats must be ON to use /spawnpoint.", "You can also sleep in a bed to set spawn in Survival."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/spawnpoint @p ~ ~ ~"],
+        "notes": ["Cheats must be ON to use /spawnpoint.", "You can also sleep in a bed to set spawn in Survival."]
+      }
+    },
+    {
+      "id": "time_day",
+      "title": "Make it daytime",
+      "match_any": ["make it day", "daytime", "sunrise", "morning"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/time set day"],
+        "notes": ["Cheats must be ON to change time."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/time set day"],
+        "notes": ["Cheats must be ON to change time."]
+      }
+    },
+    {
+      "id": "time_night",
+      "title": "Make it nighttime",
+      "match_any": ["make it night", "nighttime", "midnight"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/time set night"],
+        "notes": ["Cheats must be ON to change time."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/time set night"],
+        "notes": ["Cheats must be ON to change time."]
+      }
+    },
+    {
+      "id": "weather_clear",
+      "title": "Clear weather",
+      "match_any": ["stop rain", "clear weather", "no rain", "sunny"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/weather clear"],
+        "notes": ["Cheats must be ON to change weather."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/weather clear"],
+        "notes": ["Cheats must be ON to change weather."]
+      }
+    },
+    {
+      "id": "weather_rain",
+      "title": "Start rain",
+      "match_any": ["make it rain", "rain", "start rain"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/weather rain"],
+        "notes": ["Cheats must be ON to change weather."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/weather rain"],
+        "notes": ["Cheats must be ON to change weather."]
+      }
+    },
+    {
+      "id": "weather_thunder",
+      "title": "Start thunderstorm",
+      "match_any": ["thunder", "lightning", "storm"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/weather thunder"],
+        "notes": ["Cheats must be ON to change weather."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/weather thunder"],
+        "notes": ["Cheats must be ON to change weather."]
+      }
+    },
+    {
+      "id": "difficulty_peaceful",
+      "title": "Peaceful difficulty",
+      "match_any": ["peaceful", "no monsters", "stop mobs", "easy mode off"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/difficulty peaceful"],
+        "notes": ["Cheats must be ON to change difficulty."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/difficulty peaceful"],
+        "notes": ["Cheats must be ON to change difficulty."]
+      }
+    },
+    {
+      "id": "difficulty_easy",
+      "title": "Easy difficulty",
+      "match_any": ["easy difficulty", "easy mode"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/difficulty easy"],
+        "notes": ["Cheats must be ON to change difficulty."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/difficulty easy"],
+        "notes": ["Cheats must be ON to change difficulty."]
+      }
+    },
+    {
+      "id": "difficulty_normal",
+      "title": "Normal difficulty",
+      "match_any": ["normal difficulty", "normal mode"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/difficulty normal"],
+        "notes": ["Cheats must be ON to change difficulty."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/difficulty normal"],
+        "notes": ["Cheats must be ON to change difficulty."]
+      }
+    },
+    {
+      "id": "difficulty_hard",
+      "title": "Hard difficulty",
+      "match_any": ["hard difficulty", "hard mode"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/difficulty hard"],
+        "notes": ["Cheats must be ON to change difficulty."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/difficulty hard"],
+        "notes": ["Cheats must be ON to change difficulty."]
+      }
+    },
+    {
+      "id": "keep_inventory_on",
+      "title": "Keep inventory on death",
+      "match_any": ["keep inventory", "dont lose my stuff", "keep my items"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/gamerule keepinventory true"],
+        "notes": ["Cheats must be ON to change gamerules."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/gamerule keepInventory true"],
+        "notes": ["Cheats must be ON to change gamerules."]
+      }
+    },
+    {
+      "id": "keep_inventory_off",
+      "title": "Keep inventory off",
+      "match_any": ["turn off keep inventory", "lose my stuff again"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/gamerule keepinventory false"],
+        "notes": ["Cheats must be ON to change gamerules."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/gamerule keepInventory false"],
+        "notes": ["Cheats must be ON to change gamerules."]
+      }
+    },
+    {
+      "id": "locate_village",
+      "title": "Locate a village",
+      "match_any": ["find a village", "locate village", "where is a village"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/locate structure village"],
+        "notes": ["Cheats must be ON to locate structures."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/locate structure village"],
+        "notes": ["Cheats must be ON to locate structures."]
+      }
+    },
+    {
+      "id": "locate_stronghold",
+      "title": "Locate a stronghold",
+      "match_any": ["find stronghold", "locate stronghold", "find end portal"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/locate structure stronghold"],
+        "notes": ["Cheats must be ON to locate structures."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/locate structure stronghold"],
+        "notes": ["Cheats must be ON to locate structures."]
+      }
+    },
+    {
+      "id": "summon_horse",
+      "title": "Summon a horse",
+      "match_any": ["spawn a horse", "summon a horse", "get a horse"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/summon horse"],
+        "notes": ["Cheats must be ON to summon mobs."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/summon minecraft:horse"],
+        "notes": ["Cheats must be ON to summon mobs."]
+      }
+    },
+    {
+      "id": "summon_wolf",
+      "title": "Summon a wolf",
+      "match_any": ["spawn a wolf", "summon a wolf", "get a wolf", "dog"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/summon wolf"],
+        "notes": ["Cheats must be ON to summon mobs.", "To tame: hold bones and feed the wolf until hearts appear."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/summon minecraft:wolf"],
+        "notes": ["Cheats must be ON to summon mobs.", "To tame: hold bones and feed the wolf until hearts appear."]
+      }
+    },
+    {
+      "id": "summon_creeper",
+      "title": "Summon a creeper",
+      "match_any": ["spawn a creeper", "summon creeper"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/summon creeper"],
+        "notes": ["Cheats must be ON to summon mobs.", "Creepers can explode—be careful!"]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/summon minecraft:creeper"],
+        "notes": ["Cheats must be ON to summon mobs.", "Creepers can explode—be careful!"]
+      }
+    },
+    {
+      "id": "setblock_command_block",
+      "title": "Place a command block (Creative)",
+      "match_any": ["command block", "get command block", "how do i get a command block"],
+      "slots": [],
+      "bedrock": {
+        "requires_cheats": true,
+        "commands": ["/give @p command_block 1"],
+        "notes": ["Cheats must be ON.", "Command blocks work best in Creative."]
+      },
+      "java": {
+        "requires_cheats": true,
+        "commands": ["/give @p minecraft:command_block 1"],
+        "notes": ["Cheats must be ON.", "Command blocks work best in Creative."]
+      }
+    }
+  ]
+}
+

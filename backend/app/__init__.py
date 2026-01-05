@@ -1,0 +1,2 @@
+"""Minecraft Helper API application."""
+
